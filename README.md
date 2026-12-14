@@ -7,15 +7,16 @@
 
 </div>
   
-  <p align="center">Always learning about Java and spring, I hope able to create something that can help everyone.
-  </a><br>
+  <p align="center">Developer since 2022, now with 4 years of experience as a mid-level developer working with Java, Python and JavaScript.<br>
+  Always learning, with the same dream as day one: to create something that makes a real impact on people's lives.
+  </p><br>
   <p align="center">Already sign up there and come have dinner with me, your contribution will be very welcome, thank you!😉️</h2>
  
 </div>
 
 
                                               
-<p align="center">🚀 Learning: JAVA , Spring, SQL , JSP.</h2>                                              
+<p align="center">🚀 Skills: Java, Spring, Python, JavaScript, TypeScript, React, Node.js, SQL.</p>                                              
     
     
    <p align="center"> 🚀It is more productive to live with the weight of the search, than with the emptiness of ignorance.  </p>   
@@ -33,6 +34,9 @@
 </div>
 
 <div align="center" valign="top"><br>
+  <img align="center" alt="Java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
+  <img align="center" alt="Spring" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg">
+  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
   <img align="center" alt="Redux" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg">
   <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
