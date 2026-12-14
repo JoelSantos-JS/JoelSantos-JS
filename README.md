@@ -10,7 +10,6 @@
   <p align="center">Developer since 2022, now with 4 years of experience as a mid-level developer working with Java, Python and JavaScript.<br>
   Always learning, with the same dream as day one: to create something that makes a real impact on people's lives.
   </p><br>
-  <p align="center">Already sign up there and come have dinner with me, your contribution will be very welcome, thank you!😉️</h2>
  
 </div>
 
